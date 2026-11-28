@@ -93,7 +93,6 @@
     - '<a href="https://arxiv.org/abs/2509.04259">RLs Razor: Why Online Reinforcement Learning Forgets Less</a> <br/>'
     - '<a href="https://arxiv.org/abs/2601.18734">Self-Distilled Reasoner: On-Policy Self-Distillation for Large Language Models</a> <br/>'
     - '<a href="https://arxiv.org/abs/2601.20802">Reinforcement Learning via Self-Distillation</a> <br/>'
-    - '<a href="https://arxiv.org/abs/2502.12118">Scaling Test-Time Compute Without Verification or RL is Suboptimal</a> <br/>'
 
 - date: 10/28
   title: >
@@ -110,6 +109,9 @@
     - '<a href="https://arxiv.org/abs/2505.03335">Absolute Zero: Reinforced Self-play Reasoning with Zero Data</a> <br/>'
     - '<a href="https://arxiv.org/abs/2508.05004">R-Zero: Self-Evolving Reasoning LLM from Zero Data</a> <br/>'
     - '<a href="https://arxiv.org/abs/2512.18160">Propose, Solve, Verify: Self-Play Through Formal Verification</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2509.07414">Language Self-Play For Data-Free Training</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2506.01716">Self-Challenging Language Model Agents</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2603.19329">Goedel-Code-Prover: Hierarchical Proof Search for Open State-of-the-Art Code Verification</a> <br/>'
 
 - date: 11/11
   title: >
@@ -117,6 +119,12 @@
   topics:
     - Synthetic data and tasks <br/>
     - Environment generation
+  readings:
+    - '<a href="https://arxiv.org/abs/2107.12808">Open-Ended Learning Leads to Generally Capable Agents</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2610.14163">AutoEnvScaling: Automating the Data Flywheel with Terminal Agents</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2509.06917">Paper2Agent: Reimagining Research Papers as Interactive and Reliable AI Agents</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2608.19197">SPADE: Self-Play in Adaptive Synthetic Executable Environments</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2310.11667">SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents</a> <br/>'
 
 - date: 11/18
   title: >
@@ -124,6 +132,14 @@
   topics:
     - World models <br/>
     - Evolving evaluation and rewards
+  readings:
+    - '<a href="https://arxiv.org/abs/2602.10090">Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning</a> <br/>'
+    - '<a href="https://arxiv.org/abs/1901.01753">POET: Endlessly Generating Increasingly Complex and Diverse Learning Environments and Their Solutions</a> <br/>'
+    - '<a href="https://arxiv.org/abs/1803.10122">World Models</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2509.24527">Training Agents Inside of Scalable World Models</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2402.15391">Genie: Generative Interactive Environments</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2507.17746">Rubrics as Rewards: Reinforcement Learning Beyond Verifiable Domains</a> <br/>'
+    - '<a href="https://arxiv.org/abs/2511.19399">DR Tulu: Reinforcement Learning with Evolving Rubrics for Deep Research</a> <br/>'
 
 - date: 11/25
   title: >
