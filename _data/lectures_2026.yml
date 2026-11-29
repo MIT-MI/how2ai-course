@@ -115,7 +115,7 @@
 
 - date: 11/11
   title: >
-    Week 10 <strong>Environment evolution 1</strong> <a href=" ">[slides]</a>
+    Week 10 <strong>Environment evolution 1</strong> <a href="env_guest.pdf">[slides]</a>
   topics:
     - Synthetic data and tasks <br/>
     - Environment generation
