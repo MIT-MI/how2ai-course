@@ -1,9 +1,21 @@
+{% assign parts = page.url | split: '/' %}
+{% assign term = parts[1] %}
+{% if term == 'spring2025' %}
+  {% assign course_name = 'MAS.S60 How2AI' %}
+  {% assign syllabus = 'https://docs.google.com/document/d/1NrTLSBYnpXethpa0vrtKGr86XhGzNoLP4lUU0UaACTg/edit?usp=sharing' %}
+{% else %}
+  {% assign term = 'fall2026' %}
+  {% assign course_name = site.name %}
+  {% assign syllabus = 'https://docs.google.com/document/d/1H1vs32fhWaxEuP6-nA2GP-a1aFuEmjOXNMcer2UyKpM/edit?usp=sharing' %}
+{% endif %}
+{% assign home = '/' | append: term | append: '/' | relative_url %}
+
 <header class="site-header">
 
   <div class="wrapper">
 
     <span class="site-title">
-      <a class="page-link" href="{{ site.baseurl | prepend: site.url }}/fall2026/">{{ site.name }}</a>
+      <a class="page-link" href="{{ home }}">{{ course_name }}</a>
     </span>
 
     <nav class="site-nav">
@@ -19,10 +31,10 @@
         </label>
 
       <div class="trigger">
-        <a class="page-link" href="/how2ai-course/fall2026/">home</a>
-        <a class="page-link" href="/how2ai-course/fall2026/schedule/">schedule</a>
-        <a class="page-link" target="_blank" rel="noopener noreferrer" href="https://docs.google.com/document/d/1H1vs32fhWaxEuP6-nA2GP-a1aFuEmjOXNMcer2UyKpM/edit?usp=sharing">syllabus</a>
-        <a class="page-link" href="/how2ai-course/fall2026/projects/">projects</a>
+        <a class="page-link" href="{{ home }}">home</a>
+        <a class="page-link" href="{{ home }}schedule/">schedule</a>
+        <a class="page-link" target="_blank" rel="noopener noreferrer" href="{{ syllabus }}">syllabus</a>
+        <a class="page-link" href="{{ home }}projects/">projects</a>
       </div>
     </nav>
 
